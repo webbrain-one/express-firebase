@@ -1,3 +1,5 @@
+
+
 # express-firebase
 
 Simple Firebase Admin Server using NodeJS.
@@ -23,7 +25,7 @@ to integrate with 3rd party services, or maybe custom token, or you need server-
 
 4. Copy `.env.example` file and rename it to `.env` at project root.
 
-    Change the dummy FIREBASE_DATABASE_URL value with your Firebase project databaseURL, you can find it on your Firebase Console
+    Change the dummy FIREBASE_DATABASE_URL value with your Firebase project databaseURL, you can find it on your Firebase Console. You can also set `APP_PORT` and `APP_HOST` to customize the server address (defaults to `127.0.0.1:8080`).
 
 5. Then start the server
     ```sh
